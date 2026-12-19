@@ -8,19 +8,19 @@ Este espaço reúne projetos práticos, laboratórios, exercícios e desafios de
 
 Documentar minha evolução profissional por meio de projetos práticos, demonstrando conhecimentos adquiridos, ferramentas utilizadas e soluções desenvolvidas.
 
-📂 Organização dos projetos
+📂 Organização dos projetos:
 
 Projeto| Descrição
-01 - Fundamentos| Fundamentos de tecnologia e programação
+01 - Simulação de Ataques de Força Bruta com Medusa, Hydra e Kali Linux (Mac M4);
 
-🛠️ Tecnologias e ferramentas
+🛠️ Tecnologias e ferramentas:
 
-- Linux
-- Git e GitHub
-- Docker
-- Kali Linux
-- Nmap
-- Apple silicon (Rosetta 2)
+- Linux;
+- Git e GitHub;
+- Docker;
+- Kali Linux;
+- Nmap;
+- Apple silicon (Rosetta 2);
 
 📚 Aprendizado contínuo
 
