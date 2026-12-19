@@ -1,0 +1,76 @@
+ Simulação de Ataques de Força Bruta com Medusa, Hydra e Kali Linux (Mac M4)
+
+Projeto prático desenvolvido para o módulo Simulando um Ataque de Brute Force de Senhas com Medusa e Kali Linux do Bootcamp Santander Cibersegurança na DIO.
+
+O objetivo foi simular ataques controlados de força bruta e Password spraying em serviços comuns (FTP, Web/DVWA e SMB), validar os acessos obtidos e documentar medidas de mitigação.
+
+--
+
+ 1. Adaptação do Ambiente para Mac M4 (Apple Silicon)
+
+Originalmente, o laboratório propõe duas VMs no VirtualBox (Kali Linux e Metasploitable 2). No Mac M4 (arquitetura ARM64), a imagem tradicional do Metasploitable 2 (compilada para x86/amd64) não executa nativamente.
+
+ Solução aplicada
+- Atacante: VM com Kali Linux (ARM64) em rede NAT (`10.0.2.2` apontando para o host macOS).
+- Alvo: Container `tleemcjr/metasploitable2:latest`, rodando no Docker Desktop para macOS com emulação Rosetta 2 ativada (`Settings > General > Use Rosetta for x86/amd64 emulation on Apple Silicon`).
+- Mapeamento de portas: para evitar conflito com portas reservadas do macOS, as portas do container foram mapeadas para portas altas no host:
+
+bash
+docker run --platform linux/amd64 --name metasploitable2 -p 2121:21 -p 2222:22 -p 8080:80 -p 4455:445 -it tleemcjr/metasploitable2:latest sh -c "/bin/services.sh && bash"
+
+
+Validação de conectividade no Kali
+bash
+nmap -sV -p 2121,2222,8080,4455 10.0.2.2
+
+Print da saída do nmap nas imagens
+
+---
+
+2. Cenários de Ataque Executados
+
+ Cenário 1: Força Bruta em FTP (Porta `2121`)
+- Ferramenta: Medusa (-M ftp) com porta customizada (-n 2121).
+- Desafio superado: ajuste das wordlists (usuarios.txt e senhas.txt) e uso correto das flags em maiúsculo (-U, -P, -M).
+
+bash
+medusa -h 10.0.2.2 -n 2121 -U usuarios.txt -P senhas.txt -M ftp -t 4
+
+
+- Validação de acesso: conexão manual confirmada com ftp 10.0.2.2 2121 (230 Login successful).
+
+Print da saída do nmap nas imagens
+
+---
+
+ Cenário 2: Automação em Formulário Web — DVWA (Porta 8080)
+- Desafio superado: ao tentar atacar /dvwa/login.php com o módulo web-form do Medusa, o servidor retornava código HTTP 302 (Redirecionamento), impedindo a leitura direta da resposta. Além disso, a página interna de treino (/dvwa/vulnerabilities/brute/index.php) exige sessão autenticada (PHPSESSID + security=low).
+- Solução aplicada: utilização do THC-Hydra (http-get-form) enviando o cookie de sessão capturado no navegador e validando o sucesso pela string S=Welcome (evitando falsos positivos):
+
+bash
+hydra -L usuarios.txt -P senhas.txt -s 8080 10.0.2.2 http-get-form "/dvwa/vulnerabilities/brute/index.php:username=^USER^&password=^PASS^&Login=Login:H=Cookie\: security=low; PHPSESSID=<SEU_PHPSESSID>:S=Welcome" -t 4
+
+
+Print da saída do nmap nas imagens
+
+---
+
+Cenário 3: Password Spraying em SMB (Porta 4455)
+- Diferença técnica: em vez de testar várias senhas em um único usuário, o Password Spraying testa uma senha comum por vez em uma lista de vários usuários (-p minúsculo), reduzindo o risco de bloqueio de contas.
+- Comando utilizado com Medusa (-M smbnt):
+
+bash
+medusa -h 10.0.2.2 -n 4455 -U usuarios.txt -p <nmsfadmin> -M smbnt -t 4
+
+Print da saída do nmap nas imagens
+
+---
+
+3. Medidas de Mitigação e Defesa
+
+Para proteger ambientes reais contra esses ataques:
+1. Política de senhas fortes: exigir comprimento mínimo, complexidade e proibir senhas padrão/comuns.
+2. Bloqueio de conta (Account Lockout) e Rate Limiting: limitar ou bloquear temporariamente tentativas consecutivas de login falhas.
+3. Autenticação Multifator (MFA): impedir que apenas usuário e senha garantam acesso mesmo em caso de vazamento.
+4. Proteção em aplicações web: uso de tokens Anti-CSRF, CAPTCHA após falhas e headers de segurança adequados.
+5. Superfície de ataque reduzida: desativar serviços legados/inseguros (como FTP em texto claro e SMB antigo), manter sistemas atualizados e restringir portas via firewall.
