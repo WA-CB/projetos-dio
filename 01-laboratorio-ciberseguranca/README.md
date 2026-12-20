@@ -172,36 +172,40 @@ A partir dos cenários estudados, foram identificadas medidas importantes para r
 - Manter sistemas atualizados.
 - Restringir portas e serviços por meio de firewall.
 
-📸 4. Evidências do projeto
 
-As capturas de tela dos procedimentos e resultados estão organizadas na pasta "imagens/".
 
-Evidência| Descrição
-01-nmap.png| Reconhecimento dos serviços com Nmap
-02-medusa-ftp.png| Teste de autenticação FTP
-03-validacao-ftp.png| Validação da conexão FTP
-04-hydra-dvwa.png| Testes na aplicação DVWA
-05-medusa-smb.png| Testes de Password Spraying em SMB
 
-Reconhecimento de serviços
+## 📸 4. Evidências do projeto
 
-"Reconhecimento com Nmap" (imagens/01-nmap.png)
+### 01 — Reconhecimento de serviços com Nmap
 
-Auditoria FTP com Medusa
+![Reconhecimento com Nmap](imagens/01-nmap.png)
 
-"Teste FTP com Medusa" (imagens/02-medusa-ftp.png)
+[🔎 Abrir imagem em tamanho original](imagens/01-nmap.png)
 
-Validação FTP
+### 02 — Auditoria FTP com Medusa
 
-"Validação de acesso FTP" (imagens/03-validacao-ftp.png)
+![Teste FTP com Medusa](imagens/02-medusa-ftp.png)
 
-Testes Web com Hydra e DVWA
+[🔎 Abrir imagem em tamanho original](imagens/02-medusa-ftp.png)
 
-"Testes de autenticação DVWA" (imagens/04-hydra-dvwa.png)
+### 03 — Validação de acesso FTP
 
-Password Spraying em SMB
+![Validação de acesso FTP](imagens/03-validacao-ftp.png)
 
-"Testes SMB com Medusa" (imagens/05-medusa-smb.png)
+[🔎 Abrir imagem em tamanho original](imagens/03-validacao-ftp.png)
+
+### 04 — Testes Web com Hydra e DVWA
+
+![Testes de autenticação DVWA](imagens/04-hydra-dvwa.png)
+
+[🔎 Abrir imagem em tamanho original](imagens/04-hydra-dvwa.png)
+
+### 05 — Password Spraying em SMB
+
+![Testes SMB com Medusa](imagens/05-medusa-smb.png)
+
+[🔎 Abrir imagem em tamanho original](imagens/05-medusa-smb.png)
 
 📚 5. Principais aprendizados
 
