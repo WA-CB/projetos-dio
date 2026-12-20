@@ -11,7 +11,7 @@ Documentar minha evolução profissional por meio de projetos práticos, demonst
 📂 Organização dos projetos:
 
 Projeto| Descrição
-01 - Simulação de Ataques de Força Bruta com Medusa, Hydra e Kali Linux (Mac M4);
+01 - laboratorio-ciberseguranca
 
 🛠️ Tecnologias e ferramentas:
 
