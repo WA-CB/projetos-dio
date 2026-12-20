@@ -1,31 +1,44 @@
-🚀 Projetos e Desafios — DIO
+🚀 Portfólio de Projetos — DIO
 
-Bem-vindo ao meu repositório de projetos e desafios desenvolvidos durante minha jornada de aprendizado na plataforma DIO (Digital Innovation One).
+Bem-vindo ao meu repositório de projetos e desafios desenvolvidos durante minha jornada de aprendizado na DIO (Digital Innovation One).
 
-Este espaço reúne projetos práticos, laboratórios, exercícios e desafios desenvolvidos para aprimorar meus conhecimentos técnicos e construir meu portfólio profissional.
+Este espaço reúne atividades práticas, laboratórios e desafios técnicos, documentando minha evolução e os conhecimentos adquiridos em diferentes áreas da tecnologia.
 
 🎯 Objetivo
 
-Documentar minha evolução profissional por meio de projetos práticos, demonstrando conhecimentos adquiridos, ferramentas utilizadas e soluções desenvolvidas.
+Construir um portfólio técnico por meio de projetos práticos, demonstrando conhecimentos, ferramentas utilizadas, soluções desenvolvidas e resultados alcançados.
 
-📂 Organização dos projetos:
+📂 Projetos desenvolvidos
 
-Projeto| Descrição
-01 - laboratorio-ciberseguranca
+🔐 Cibersegurança
 
-🛠️ Tecnologias e ferramentas:
+Projeto| Descrição| Acesso
+01. Simulação de Ataques de Força Bruta| Laboratório com Kali Linux, Medusa, Hydra, FTP, SMB e DVWA.| "Visualizar projeto" (01-laboratorio-ciberseguranca/README.md)
 
-- Linux;
-- Git e GitHub;
-- Docker;
-- Kali Linux;
-- Nmap;
-- Apple silicon (Rosetta 2);
+🛠️ Tecnologias e ferramentas
 
-📚 Aprendizado contínuo
+- Linux e Kali Linux
+- Git e GitHub
+- Docker
+- VirtualBox
+- Nmap
+- Medusa
+- THC-Hydra
+- OWASP e DVWA
 
-Cada projeto possui documentação própria, incluindo objetivos, etapas de desenvolvimento, ferramentas utilizadas, imagens e resultados obtidos.
+📚 Organização do repositório
+
+Cada projeto possui uma pasta própria, contendo:
+
+- README.md com a documentação individual.
+- Pasta de imagens com evidências dos procedimentos.
+- Arquivos e materiais utilizados durante o desenvolvimento.
+- Resultados e aprendizados obtidos.
+
+📈 Evolução e aprendizado
+
+Este portfólio será atualizado continuamente conforme novos desafios, cursos e projetos forem desenvolvidos na plataforma DIO.
 
 ---
 
-Desenvolvido durante minha jornada de aprendizado na DIO.
+Desenvolvido como parte da minha jornada de aprendizado e desenvolvimento profissional em Tecnologia e Cibersegurança.
