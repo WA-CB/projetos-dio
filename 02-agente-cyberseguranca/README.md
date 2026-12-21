@@ -84,7 +84,7 @@ O agente identificou a injeção SQL crítica, citou o MITRE ATT&CK `T1190`, apl
 
 Evidência:
 
-[![Identificação e correção de SQL Injection no app.py com MITRE ATT&CK T1190](imagens/01-corrigindo-erros)](imagens/01-corrigindo-erros)
+- "imagens/01-corrigindo-erros.png"
 
 Etapa 2 — Validação da mitigação com testes locais
 
@@ -109,7 +109,7 @@ Mitigação confirmada com sucesso para a função `fazer_login`.
 
 Evidência:
 
-[![Validação da mitigação de SQL Injection com testes automatizados no Hermes](imagens/02-erros-corrigidos)](imagens/02-erros-corrigidos)
+- "imagens/02-erros-corrigidos.png"
 
 Etapa 3 — Criação da skill `vulnerability-analysis` e especialização do agente
 
@@ -134,7 +134,7 @@ Agente especializado e integrado ao fluxo do Hermes, aplicando o roteiro defensi
 
 Evidência:
 
-[![Estrutura da skill vulnerability-analysis e regras defensivas no SKILL.md](imagens/03-criando-skills)](imagens/03-criando-skills)
+- "imagens/03-criando-skills"
 
 📊 3. Resultados e validação
 
@@ -158,9 +158,9 @@ Os resultados foram validados diretamente no terminal do VS Code com o Hermes ro
 As capturas de tela dos procedimentos e resultados estão organizadas na pasta "imagens/."
 
 Evidência| Descrição
-01-corrigindo-erros.png | Identificação e correção de SQL Injection no "agent/app.py", com referência ao MITRE ATT&CK T1190.
-02-erros_corrigidos.png | Validação da mitigação com testes locais confirmando a rejeição de "' OR 1=1 --".
-03-criando-skills.png | Estrutura do "SKILL.md" em "skills/vulnerability-analysis/", com regras defensivas.
+![Identificação e correção de SQL Injection no "agent/app.py", com referência ao MITRE ATT&CK T1190.](imagens/01-corrigindo-erros.png)
+![Validação da mitigação com testes locais confirmando a rejeição de "' OR 1=1 --"](imagens/02-erros-corrigidos.png)
+![Estrutura do "SKILL.md" em "skills/vulnerability-analysis/", com regras defensivas](imagens/03-criando-skills.png)
 
 Identificação e correção de SQL Injection ("agent/app.py")
 
