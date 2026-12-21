@@ -10,7 +10,7 @@ Construir um portfólio técnico por meio de projetos práticos, demonstrando co
 
 📂 Projetos desenvolvidos
 
-🔐 Cibersegurança
+🔐 Santander - Ciber segurança do Zero a prática.
 
 Projeto| Descrição| Acesso
 01. Simulação de Ataques de Força Bruta| Laboratório com Kali Linux, Medusa, Hydra, FTP, SMB e DVWA.| [Visualizar projeto](./01-laboratorio-ciberseguranca/README.md)
