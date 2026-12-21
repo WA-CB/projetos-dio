@@ -153,53 +153,52 @@ Os resultados foram validados diretamente no terminal do VS Code com o Hermes ro
 - Limitação técnica: a qualidade da análise depende da clareza das instruções em Markdown e do contexto fornecido pelo usuário.
 - Recomendação: em produção, além de consultas parametrizadas, armazenar senhas com hash próprio (como `Argon2id`) em vez de texto puro.
 
-📸 5. Evidências do projeto
+ 📸 5. Evidências do projeto
 
-As capturas de tela estão organizadas na pasta `imagens/`.
+As capturas de tela dos procedimentos e resultados estão organizadas na pasta "imagens/".
 
-| Evidência | Descrição |
-| :--- | :--- |
-| `01-corrigindo-erros.png` | Identificação e correção de SQL Injection no `agent/app.py` com citação ao MITRE ATT&CK `T1190`. |
-| `02-erros_corrigidos.png` | Validação da mitigação com testes locais confirmando rejeição de `' OR 1=1 --`. |
-| `03-criando-skills.png` | Estrutura do `SKILL.md` em `skills/vulnerability-analysis/` com regras defensivas. |
+Evidência| Descrição
+01-corrigindo-erros.png| Identificação e correção de SQL Injection no "agent/app.py", com referência ao MITRE ATT&CK T1190.
+02-erros_corrigidos.png| Validação da mitigação com testes locais confirmando a rejeição de "' OR 1=1 --".
+03-criando-skills.png| Estrutura do "SKILL.md" em "skills/vulnerability-analysis/", com regras defensivas.
 
-Registro visual
+Identificação e correção de SQL Injection ("agent/app.py")
 
-Análise e correção de SQL Injection (`agent/app.py`)
-
-[![Identificação e correção de SQL Injection no app.py com MITRE ATT&CK T1190](imagens/01-corrigindo-erros)](imagens/01-corrigindo-erros)
+""Identificação e correção de SQL Injection no app.py com MITRE ATT&CK T1190" (imagens/01-corrigindo-erros.png)" (imagens/01-corrigindo-erros.png)
 
 Validação da mitigação com testes locais
 
-[![Validação da mitigação de SQL Injection com testes automatizados no Hermes](imagens/02-erros-corrigidos)](imagens/02-erros-corrigidos)
+""Validação da mitigação de SQL Injection com testes automatizados no Hermes" (imagens/02-erros_corrigidos.png)" (imagens/02-erros_corrigidos.png)
 
-Skill `vulnerability-analysis` (`SKILL.md`)
+Skill vulnerability-analysis ("SKILL.md")
 
-[![Estrutura da skill vulnerability-analysis e regras defensivas no SKILL.md](imagens/03-criando-skills)](imagens/03-criando-skills)
+""Estrutura da skill vulnerability-analysis e regras defensivas no SKILL.md" (imagens/03-criando-skills.png)" (imagens/03-criando-skills.png)
 
 📚 6. Principais aprendizados
 
 Durante o desenvolvimento deste projeto, foram trabalhados conhecimentos importantes:
 
-- Como especializar agentes de IA apenas com arquivos estruturados (skills, base de conhecimento e persona), sem necessidade de treinar modelos.
-- Aplicação prática de conceitos de cibersegurança: vulnerabilidade, ameaça, risco, tríade CIA, AppSec (SQL Injection e parametrização) e MITRE ATT&CK (`T1190`).
+- Como especializar agentes de IA por meio de arquivos estruturados (skills, base de conhecimento e persona), sem necessidade de treinar modelos.
+- Aplicação prática de conceitos de cibersegurança: vulnerabilidade, ameaça, risco, tríade CIA, AppSec, SQL Injection e parametrização de consultas.
+- Referência ao MITRE ATT&CK ("T1190").
 - Importância da coleta de contexto e avaliação de impacto, probabilidade e severidade antes de propor soluções técnicas.
 - Organização de documentação técnica e evidências para portfólio profissional.
 
 ⚙️ 7. Tecnologias e ferramentas utilizadas
 
-| Tecnologia / Ferramenta | Aplicação |
-| :--- | :--- |
-| Hermes | Execução do DIO Agent localmente via terminal do VS Code. |
-| Markdown | Criação da skill, base de conhecimento, persona e regras em `AGENTS.md`. |
-| Python / SQLite | Criação e teste do `agent/app.py` para simulação e mitigação de SQL Injection. |
-| Git / GitHub | Versionamento e publicação do projeto em repositório público. |
+Tecnologia / Ferramenta| Aplicação
+Hermes| Execução do DIO Agent localmente via terminal do VS Code.
+Markdown| Criação da skill, base de conhecimento, persona e regras em "AGENTS.md".
+Python / SQLite| Criação e teste do "agent/app.py" para simulação e mitigação de SQL Injection.
+Git / GitHub| Versionamento e publicação do projeto em repositório público.
 
 ⚠️ 8. Considerações finais
 
-Este projeto demonstrou na prática como é possível transformar um agente de IA genérico em um mentor especializado em cibersegurança por meio de engenharia de contexto e arquivos bem estruturados. A experiência reforçou a importância do pensamento crítico, da análise de risco e da postura defensiva na resolução de problemas reais.
+Este projeto demonstrou na prática como é possível transformar um agente de IA genérico em um mentor especializado em cibersegurança por meio de engenharia de contexto e arquivos bem estruturados.
 
-> **Aviso:** Todo o conteúdo, código e cenários presentes neste repositório têm finalidade exclusivamente educacional e foram testados em ambientes de laboratório controlados.
+A experiência reforçou a importância do pensamento crítico, da análise de risco e da postura defensiva na resolução de problemas reais.
+
+«Aviso: Todo o conteúdo, código e cenários presentes neste repositório têm finalidade exclusivamente educacional e foram testados em ambientes de laboratório controlados.»
 
 🎓 9. Origem do projeto
 
@@ -211,12 +210,14 @@ Módulo / Desafio: Criando um Mentor de Cibersegurança com o DIO Agent
 
 Referências:
 
-- [Repositório Base — DIO Agent](https://github.com/digitalinnovationone/dio-agent)
+- Repositório Base — DIO Agent
 - Documentação oficial do Hermes
 - MITRE ATT&CK Framework
+
+---
 
 Desenvolvido para fins educacionais e como parte da construção do meu portfólio profissional em tecnologia.
 
 Autor: Weslley Almeida
 
-[GitHub](https://github.com/SEU-USUARIO)
+"GitHub" (https://github.com/SEU-USUARIO)
