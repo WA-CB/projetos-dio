@@ -14,6 +14,7 @@ Construir um portfólio técnico por meio de projetos práticos, demonstrando co
 
 Projeto| Descrição| Acesso
 01. Simulação de Ataques de Força Bruta| Laboratório com Kali Linux, Medusa, Hydra, FTP, SMB e DVWA.| [Visualizar projeto](./01-laboratorio-ciberseguranca/README.md)
+02. Agente de Cyber Segurança |  [Visualizar projeto](./02-agente-cyberseguranca/README.md)
 
 🛠️ Tecnologias e ferramentas
 
@@ -25,6 +26,7 @@ Projeto| Descrição| Acesso
 - Medusa
 - THC-Hydra
 - OWASP e DVWA
+- VSCode
 
 📚 Organização do repositório
 
