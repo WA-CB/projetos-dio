@@ -84,7 +84,7 @@ O agente identificou a injeção SQL crítica, citou o MITRE ATT&CK `T1190`, apl
 
 Evidência:
 
-[![Identificação e correção de SQL Injection no app.py com MITRE ATT&CK T1190](imagens/01-corrigindo_erros)](imagens/01-corrigindo_erros)
+[![Identificação e correção de SQL Injection no app.py com MITRE ATT&CK T1190](imagens/01-corrigindo-erros)](imagens/01-corrigindo-erros)
 
 Etapa 2 — Validação da mitigação com testes locais
 
@@ -109,7 +109,7 @@ Mitigação confirmada com sucesso para a função `fazer_login`.
 
 Evidência:
 
-[![Validação da mitigação de SQL Injection com testes automatizados no Hermes](imagens/02-erros_corrigidos)](imagens/02-erros_corrigidos)
+[![Validação da mitigação de SQL Injection com testes automatizados no Hermes](imagens/02-erros-corrigidos)](imagens/02-erros-corrigidos)
 
 Etapa 3 — Criação da skill `vulnerability-analysis` e especialização do agente
 
