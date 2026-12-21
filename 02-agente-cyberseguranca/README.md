@@ -155,12 +155,12 @@ Os resultados foram validados diretamente no terminal do VS Code com o Hermes ro
 
  📸 5. Evidências do projeto
 
-As capturas de tela dos procedimentos e resultados estão organizadas na pasta "imagens/".
+As capturas de tela dos procedimentos e resultados estão organizadas na pasta "imagens/."
 
 Evidência| Descrição
-01-corrigindo-erros.png| Identificação e correção de SQL Injection no "agent/app.py", com referência ao MITRE ATT&CK T1190.
-02-erros_corrigidos.png| Validação da mitigação com testes locais confirmando a rejeição de "' OR 1=1 --".
-03-criando-skills.png| Estrutura do "SKILL.md" em "skills/vulnerability-analysis/", com regras defensivas.
+01-corrigindo-erros.png | Identificação e correção de SQL Injection no "agent/app.py", com referência ao MITRE ATT&CK T1190.
+02-erros_corrigidos.png | Validação da mitigação com testes locais confirmando a rejeição de "' OR 1=1 --".
+03-criando-skills.png | Estrutura do "SKILL.md" em "skills/vulnerability-analysis/", com regras defensivas.
 
 Identificação e correção de SQL Injection ("agent/app.py")
 
